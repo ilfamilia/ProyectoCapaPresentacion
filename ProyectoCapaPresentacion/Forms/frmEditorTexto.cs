@@ -16,5 +16,10 @@ namespace ProyectoCapaPresentacion.Forms
         {
             InitializeComponent();
         }
+
+        private void guardarComoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
