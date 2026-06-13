@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="ProyectoCapaPresentacion/ProyectoCapaPresentacion.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ProyectoCapaPresentacion/ProyectoCapaPresentacion.csproj" Id="a4751a74-5b3f-4a17-a498-1a6b3e6714ed" />
 </Solution>
