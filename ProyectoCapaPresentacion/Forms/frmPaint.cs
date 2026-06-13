@@ -8,18 +8,13 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace ProyectoCapaPresentacion
+namespace ProyectoCapaPresentacion.Forms
 {
-    public partial class frmMenuPrincipal : Form
+    public partial class frmPaint : Form
     {
-        public frmMenuPrincipal()
+        public frmPaint()
         {
             InitializeComponent();
-        }
-
-        private void frmMenuPrincipal_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }

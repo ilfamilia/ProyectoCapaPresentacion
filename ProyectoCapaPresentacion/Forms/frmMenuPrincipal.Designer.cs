@@ -78,6 +78,7 @@
             this.btnEditorTexto.TabIndex = 1;
             this.btnEditorTexto.Text = "Editor de Texto";
             this.btnEditorTexto.UseVisualStyleBackColor = true;
+            this.btnEditorTexto.Click += new System.EventHandler(this.btnEditorTexto_Click);
             // 
             // btnPaint
             // 
@@ -88,6 +89,7 @@
             this.btnPaint.TabIndex = 2;
             this.btnPaint.Text = "Paint";
             this.btnPaint.UseVisualStyleBackColor = true;
+            this.btnPaint.Click += new System.EventHandler(this.btnPaint_Click);
             // 
             // btnCalculadora
             // 
@@ -98,6 +100,7 @@
             this.btnCalculadora.TabIndex = 3;
             this.btnCalculadora.Text = "Calculadora";
             this.btnCalculadora.UseVisualStyleBackColor = true;
+            this.btnCalculadora.Click += new System.EventHandler(this.btnCalculadora_Click);
             // 
             // frmMenuPrincipal
             // 
