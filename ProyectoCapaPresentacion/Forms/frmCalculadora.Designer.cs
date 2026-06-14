@@ -123,6 +123,7 @@
             this.btnSiete.TabIndex = 0;
             this.btnSiete.Text = "7";
             this.btnSiete.UseVisualStyleBackColor = true;
+            this.btnSiete.Click += new System.EventHandler(this.btnSiete_Click);
             // 
             // btnOcho
             // 
@@ -135,6 +136,7 @@
             this.btnOcho.TabIndex = 1;
             this.btnOcho.Text = "8";
             this.btnOcho.UseVisualStyleBackColor = true;
+            this.btnOcho.Click += new System.EventHandler(this.btnOcho_Click);
             // 
             // btnNueve
             // 
@@ -147,6 +149,7 @@
             this.btnNueve.TabIndex = 2;
             this.btnNueve.Text = "9";
             this.btnNueve.UseVisualStyleBackColor = true;
+            this.btnNueve.Click += new System.EventHandler(this.btnNueve_Click);
             // 
             // btnDividir
             // 
@@ -157,8 +160,9 @@
             this.btnDividir.Name = "btnDividir";
             this.btnDividir.Size = new System.Drawing.Size(81, 65);
             this.btnDividir.TabIndex = 3;
-            this.btnDividir.Text = "/";
+            this.btnDividir.Text = "÷";
             this.btnDividir.UseVisualStyleBackColor = true;
+            this.btnDividir.Click += new System.EventHandler(this.btnDividir_Click);
             // 
             // btnCuatro
             // 
@@ -171,6 +175,7 @@
             this.btnCuatro.TabIndex = 4;
             this.btnCuatro.Text = "4";
             this.btnCuatro.UseVisualStyleBackColor = true;
+            this.btnCuatro.Click += new System.EventHandler(this.btnCuatro_Click);
             // 
             // btnCinco
             // 
@@ -183,6 +188,7 @@
             this.btnCinco.TabIndex = 5;
             this.btnCinco.Text = "5";
             this.btnCinco.UseVisualStyleBackColor = true;
+            this.btnCinco.Click += new System.EventHandler(this.btnCinco_Click);
             // 
             // btnSeis
             // 
@@ -195,6 +201,7 @@
             this.btnSeis.TabIndex = 6;
             this.btnSeis.Text = "6";
             this.btnSeis.UseVisualStyleBackColor = true;
+            this.btnSeis.Click += new System.EventHandler(this.btnSeis_Click);
             // 
             // btnMultiplicar
             // 
@@ -205,8 +212,9 @@
             this.btnMultiplicar.Name = "btnMultiplicar";
             this.btnMultiplicar.Size = new System.Drawing.Size(81, 65);
             this.btnMultiplicar.TabIndex = 7;
-            this.btnMultiplicar.Text = "*";
+            this.btnMultiplicar.Text = "x";
             this.btnMultiplicar.UseVisualStyleBackColor = true;
+            this.btnMultiplicar.Click += new System.EventHandler(this.btnMultiplicar_Click);
             // 
             // btnUno
             // 
@@ -219,6 +227,7 @@
             this.btnUno.TabIndex = 8;
             this.btnUno.Text = "1";
             this.btnUno.UseVisualStyleBackColor = true;
+            this.btnUno.Click += new System.EventHandler(this.btnUno_Click);
             // 
             // btnDos
             // 
@@ -231,6 +240,7 @@
             this.btnDos.TabIndex = 9;
             this.btnDos.Text = "2";
             this.btnDos.UseVisualStyleBackColor = true;
+            this.btnDos.Click += new System.EventHandler(this.btnDos_Click);
             // 
             // btnTres
             // 
@@ -243,6 +253,7 @@
             this.btnTres.TabIndex = 10;
             this.btnTres.Text = "3";
             this.btnTres.UseVisualStyleBackColor = true;
+            this.btnTres.Click += new System.EventHandler(this.btnTres_Click);
             // 
             // btnRestar
             // 
@@ -255,6 +266,7 @@
             this.btnRestar.TabIndex = 11;
             this.btnRestar.Text = "-";
             this.btnRestar.UseVisualStyleBackColor = true;
+            this.btnRestar.Click += new System.EventHandler(this.btnRestar_Click);
             // 
             // btnCero
             // 
@@ -267,6 +279,7 @@
             this.btnCero.TabIndex = 12;
             this.btnCero.Text = "0";
             this.btnCero.UseVisualStyleBackColor = true;
+            this.btnCero.Click += new System.EventHandler(this.btnCero_Click);
             // 
             // btnLimpiar
             // 
@@ -279,6 +292,7 @@
             this.btnLimpiar.TabIndex = 13;
             this.btnLimpiar.Text = "C";
             this.btnLimpiar.UseVisualStyleBackColor = true;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // btnIgual
             // 
@@ -291,6 +305,7 @@
             this.btnIgual.TabIndex = 14;
             this.btnIgual.Text = "=";
             this.btnIgual.UseVisualStyleBackColor = true;
+            this.btnIgual.Click += new System.EventHandler(this.btnIgual_Click);
             // 
             // btnSumar
             // 
@@ -303,6 +318,7 @@
             this.btnSumar.TabIndex = 15;
             this.btnSumar.Text = "+";
             this.btnSumar.UseVisualStyleBackColor = true;
+            this.btnSumar.Click += new System.EventHandler(this.btnSumar_Click);
             // 
             // frmCalculadora
             // 
