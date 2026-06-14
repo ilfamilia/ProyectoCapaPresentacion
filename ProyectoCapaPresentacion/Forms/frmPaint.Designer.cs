@@ -99,6 +99,7 @@
             this.btnRojo.TabIndex = 0;
             this.btnRojo.Text = "Rojo";
             this.btnRojo.UseVisualStyleBackColor = true;
+            this.btnRojo.Click += new System.EventHandler(this.btnRojo_Click);
             // 
             // btnAzul
             // 
@@ -108,6 +109,7 @@
             this.btnAzul.TabIndex = 1;
             this.btnAzul.Text = "Azul";
             this.btnAzul.UseVisualStyleBackColor = true;
+            this.btnAzul.Click += new System.EventHandler(this.btnAzul_Click);
             // 
             // btnVerde
             // 
@@ -117,6 +119,7 @@
             this.btnVerde.TabIndex = 2;
             this.btnVerde.Text = "Verde";
             this.btnVerde.UseVisualStyleBackColor = true;
+            this.btnVerde.Click += new System.EventHandler(this.btnVerde_Click);
             // 
             // btnAmarillo
             // 
@@ -126,6 +129,7 @@
             this.btnAmarillo.TabIndex = 3;
             this.btnAmarillo.Text = "Amarillo";
             this.btnAmarillo.UseVisualStyleBackColor = true;
+            this.btnAmarillo.Click += new System.EventHandler(this.btnAmarillo_Click);
             // 
             // btnBlanco
             // 
@@ -135,6 +139,7 @@
             this.btnBlanco.TabIndex = 4;
             this.btnBlanco.Text = "Blanco";
             this.btnBlanco.UseVisualStyleBackColor = true;
+            this.btnBlanco.Click += new System.EventHandler(this.btnBlanco_Click);
             // 
             // btnNegro
             // 
@@ -144,6 +149,7 @@
             this.btnNegro.TabIndex = 5;
             this.btnNegro.Text = "Negro";
             this.btnNegro.UseVisualStyleBackColor = true;
+            this.btnNegro.Click += new System.EventHandler(this.btnNegro_Click);
             // 
             // btnSeleccionarColor
             // 
@@ -153,6 +159,7 @@
             this.btnSeleccionarColor.TabIndex = 6;
             this.btnSeleccionarColor.Text = "Más colores...";
             this.btnSeleccionarColor.UseVisualStyleBackColor = true;
+            this.btnSeleccionarColor.Click += new System.EventHandler(this.btnSeleccionarColor_Click);
             // 
             // pnlLienzo
             // 
