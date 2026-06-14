@@ -50,7 +50,7 @@
             this.archivoToolStripMenuItem});
             this.mnsEditor.Location = new System.Drawing.Point(0, 0);
             this.mnsEditor.Name = "mnsEditor";
-            this.mnsEditor.Size = new System.Drawing.Size(885, 72);
+            this.mnsEditor.Size = new System.Drawing.Size(885, 56);
             this.mnsEditor.TabIndex = 0;
             this.mnsEditor.Text = "menuStrip1";
             // 
@@ -61,7 +61,7 @@
             this.guardarToolStripMenuItem,
             this.guardarComoToolStripMenuItem});
             this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-            this.archivoToolStripMenuItem.Size = new System.Drawing.Size(168, 68);
+            this.archivoToolStripMenuItem.Size = new System.Drawing.Size(168, 57);
             this.archivoToolStripMenuItem.Text = "Archivo";
             // 
             // abrirToolStripMenuItem
@@ -69,18 +69,21 @@
             this.abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
             this.abrirToolStripMenuItem.Size = new System.Drawing.Size(538, 66);
             this.abrirToolStripMenuItem.Text = "Abrir";
+            this.abrirToolStripMenuItem.Click += new System.EventHandler(this.abrirToolStripMenuItem_Click);
             // 
             // guardarToolStripMenuItem
             // 
             this.guardarToolStripMenuItem.Name = "guardarToolStripMenuItem";
             this.guardarToolStripMenuItem.Size = new System.Drawing.Size(538, 66);
             this.guardarToolStripMenuItem.Text = "Guardar";
+            this.guardarToolStripMenuItem.Click += new System.EventHandler(this.guardarToolStripMenuItem_Click);
             // 
             // guardarComoToolStripMenuItem
             // 
             this.guardarComoToolStripMenuItem.Name = "guardarComoToolStripMenuItem";
             this.guardarComoToolStripMenuItem.Size = new System.Drawing.Size(538, 66);
             this.guardarComoToolStripMenuItem.Text = "Guardar Como";
+            this.guardarComoToolStripMenuItem.Click += new System.EventHandler(this.guardarComoToolStripMenuItem_Click);
             // 
             // txtEditor
             // 
@@ -88,11 +91,11 @@
             this.txtEditor.AcceptsTab = true;
             this.txtEditor.Dock = System.Windows.Forms.DockStyle.Fill;
             this.txtEditor.Font = new System.Drawing.Font("Consolas", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtEditor.Location = new System.Drawing.Point(0, 72);
+            this.txtEditor.Location = new System.Drawing.Point(0, 56);
             this.txtEditor.Multiline = true;
             this.txtEditor.Name = "txtEditor";
             this.txtEditor.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.txtEditor.Size = new System.Drawing.Size(885, 507);
+            this.txtEditor.Size = new System.Drawing.Size(885, 523);
             this.txtEditor.TabIndex = 1;
             this.txtEditor.WordWrap = false;
             // 
@@ -114,17 +117,18 @@
             this.btnLimpiar.TabIndex = 0;
             this.btnLimpiar.Text = "Limpiar editor";
             this.btnLimpiar.UseVisualStyleBackColor = true;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // ofdArchivo
             // 
             this.ofdArchivo.FileName = "openFileDialog1";
-            this.ofdArchivo.Filter = "Archivos de texto (.txt)|.txt|Todos los archivos (.)|.";
+            this.ofdArchivo.Filter = "Archivos de texto (*.txt)|*.txt|Todos los archivos (*.*)|*.*";
             this.ofdArchivo.Title = "Abrir archivo de texto";
             // 
             // sfdArchivo
             // 
             this.sfdArchivo.DefaultExt = "txt";
-            this.sfdArchivo.Filter = "Archivos de texto (.txt)|.txt|Todos los archivos (.)|.";
+            this.sfdArchivo.Filter = "Archivos de texto (*.txt)|*.txt|Todos los archivos (*.*)|*.*";
             this.sfdArchivo.Title = "Guardar archivo de texto";
             // 
             // frmEditorTexto
