@@ -437,5 +437,15 @@ namespace ProyectoCapaPresentacion.Forms
         {
             AplicarPorcentaje();
         }
+
+        private void frmCalculadora_Load(object sender, EventArgs e)
+        {
+            this.ActiveControl = null;
+        }
+
+        private void frmCalculadora_Shown(object sender, EventArgs e)
+        {
+            btnLimpiar.Focus();
+        }
     }
 }

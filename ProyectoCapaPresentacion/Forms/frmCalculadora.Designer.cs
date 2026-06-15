@@ -79,6 +79,7 @@
             this.txtPantalla.ReadOnly = true;
             this.txtPantalla.Size = new System.Drawing.Size(358, 135);
             this.txtPantalla.TabIndex = 0;
+            this.txtPantalla.TabStop = false;
             this.txtPantalla.Text = "0";
             this.txtPantalla.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             // 
@@ -394,6 +395,8 @@
             this.Name = "frmCalculadora";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Calculadora";
+            this.Load += new System.EventHandler(this.frmCalculadora_Load);
+            this.Shown += new System.EventHandler(this.frmCalculadora_Shown);
             this.tlpPrincipal.ResumeLayout(false);
             this.tlpPrincipal.PerformLayout();
             this.tlpBotones.ResumeLayout(false);
