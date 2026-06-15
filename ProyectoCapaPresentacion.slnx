@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
+    <File Path="README.md" />
   </Folder>
   <Project Path="ProyectoCapaPresentacion/ProyectoCapaPresentacion.csproj" Id="a4751a74-5b3f-4a17-a498-1a6b3e6714ed" />
 </Solution>
