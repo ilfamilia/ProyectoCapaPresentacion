@@ -142,6 +142,7 @@ namespace ProyectoCapaPresentacion.Forms
                 expresionActual.EndsWith(")"))
             {
                 expresionActual = expresionActual.Substring(0, posicionInicio - 2) + ultimoNumero;
+                expresionActual = expresionActual.Substring(0, expresionActual.Length - 1);
             }
             else
             {
